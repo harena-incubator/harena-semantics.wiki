@@ -1,4 +1,4 @@
-In order to enable exact match on solr:
+In order to enable exact match on solr it is necessary change the type field to be matched:
 
 * Edit the field type `text_lr`<sup>1</sup>, through the schema API [https://lucene.apache.org/solr/guide/6_6/schema-api.html](https://lucene.apache.org/solr/guide/6_6/schema-api.html). To achieve such work, the harena-asm's postman has a client end point `POST replace field type`<sup>2</sup>.
 * To step 1 work, it is necessary to load extra libs to the collection core. It is achieved by adding the following code to the file `data/{SOLR_CORE}/conf/solrconfig.xml`:
